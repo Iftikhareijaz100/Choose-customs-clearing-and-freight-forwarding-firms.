@@ -1,0 +1,17 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel and local tooling
+.vercel/
+node_modules/
+__pycache__/
+*.log
+
+# Secrets must never be committed
+.env
+.env.*
+!.env.example
+*.pem
