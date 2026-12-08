@@ -18,6 +18,8 @@ public/                      everything visitors get (this is what Vercel serves
   favicon.*, icon-*.png, apple-touch-icon.png, og-image.png
   assets/js/config.js        database address and public key, tracking on/off
   assets/js/gaasify.js       saves the contact form and counts visits (anonymous)
+  assets/js/smooth.js        smooth mouse-wheel scrolling and gliding in-page links
+  assets/js/lenis.min.js     the small open-source library (Lenis, MIT) that smooth.js uses
 supabase/
   migrations/                the database, exactly as applied (do not edit old files)
   README.md                  what is stored, how it is locked down, how to read it
@@ -57,6 +59,7 @@ Messages sent through the form while testing are saved for real: mark them `spam
 | Add a business email | `CONTACT.email` in `public/index.html` |
 | Set the final domain | `python3 scripts/build.py https://yourdomain.com`, then commit and push |
 | Stop counting visits | `tracking: false` in `public/assets/js/config.js` |
+| Go back to plain browser scrolling | `smoothScroll: false` in `public/assets/js/config.js` |
 | Change what the contact form saves | new file in `supabase/migrations/`, then update `public/index.html` |
 
 ## Secrets

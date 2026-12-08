@@ -4,5 +4,6 @@
 window.GAASIFY_CONFIG = {
   supabaseUrl: 'https://kliwcigjwhxghhngdxei.supabase.co',
   supabasePublishableKey: 'sb_publishable_vQmeNQ5P4Y-UvYJpnJGpHw_PG24q1Dz',
-  tracking: true // set to false to stop counting visits (the contact form keeps working)
+  tracking: true, // set to false to stop counting visits (the contact form keeps working)
+  smoothScroll: true // set to false for plain browser scrolling instead of the smooth glide
 };
