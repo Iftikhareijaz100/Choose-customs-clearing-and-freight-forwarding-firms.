@@ -1,0 +1,3 @@
+GSAP and ScrollTrigger (version 3.12.5) are by GreenSock and are free to use under the GSAP "Standard License".
+Read it here: https://gsap.com/standard-license/
+The files in this folder are the unchanged published copies, now served from this website instead of cdnjs.

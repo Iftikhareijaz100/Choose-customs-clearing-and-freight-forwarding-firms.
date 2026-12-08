@@ -19,7 +19,10 @@ public/                      everything visitors get (this is what Vercel serves
   assets/js/config.js        database address and public key, tracking on/off
   assets/js/gaasify.js       saves the contact form and counts visits (anonymous)
   assets/js/smooth.js        smooth mouse-wheel scrolling and gliding in-page links
-  assets/js/lenis.min.js     the small open-source library (Lenis, MIT) that smooth.js uses
+  assets/js/vendor/          open-source libraries served from this site (not from another company):
+                             GSAP and ScrollTrigger (animation), Lenis (smooth scrolling, MIT). The file
+                             names carry the version, so they can be cached for a year.
+  assets/fonts/              the Archivo and Public Sans fonts (SIL Open Font License), see FONT-LICENSES.txt
 supabase/
   migrations/                the database, exactly as applied (do not edit old files)
   README.md                  what is stored, how it is locked down, how to read it
@@ -27,6 +30,7 @@ docs/
   LAUNCH.md                  steps to finish before and after going live
   N8N-AGENT.md               build guide for the WhatsApp agent
 scripts/build.py             adds canonical links, sitemap.xml and robots.txt for your domain
+scripts/build-fonts.py       rebuilds the trimmed font files in public/assets/fonts (rarely needed)
 vercel.json                  hosting settings: security headers and the public folder
 ```
 
@@ -61,6 +65,18 @@ Messages sent through the form while testing are saved for real: mark them `spam
 | Stop counting visits | `tracking: false` in `public/assets/js/config.js` |
 | Go back to plain browser scrolling | `smoothScroll: false` in `public/assets/js/config.js` |
 | Change what the contact form saves | new file in `supabase/migrations/`, then update `public/index.html` |
+
+## Speed
+
+The site is built to load fast on slow phones, because speed helps visitors and search ranking.
+
+- Fonts and animation libraries come from this website itself, so the browser opens one connection, not four.
+- The home page asks the browser to fetch the two main fonts and the scripts early (`<link rel="preload">`).
+- Files with a version in the name (`assets/fonts/*`, `assets/js/vendor/*`) are cached for a year.
+  To update a library, add the new version as a new file name and change the link; never edit the old file.
+- Our own scripts and icons are cached for an hour to a day, then refreshed quietly in the background (see `vercel.json`).
+- The security policy in `vercel.json` no longer allows Google Fonts or cdnjs. If you add a new outside service, add its address there too.
+- To re-check: run Lighthouse (or PageSpeed Insights) on the live address. The lab numbers at launch are in the commit message.
 
 ## Secrets
 

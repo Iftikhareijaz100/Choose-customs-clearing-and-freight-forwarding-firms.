@@ -1,5 +1,5 @@
 /* Gaasify smooth scrolling.
- * Mouse-wheel scrolling and in-page links glide (Lenis, self-hosted in lenis.min.js).
+ * Mouse-wheel scrolling and in-page links glide (Lenis, self-hosted in vendor/lenis-1.3.30.min.js).
  * Touch screens keep their own native scrolling. Reduced-motion users keep plain browser scrolling.
  * To switch it off for everyone, set smoothScroll:false in config.js. */
 (function () {

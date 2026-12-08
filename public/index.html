@@ -11,13 +11,28 @@
 <meta property="og:site_name" content="Gaasify">
 <meta property="og:locale" content="en_PK">
 <meta name="twitter:card" content="summary">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI for Customs Clearing Agents in Pakistan | Gaasify">
 <meta property="og:description" content="AI agents for clearing and forwarding firms in Pakistan: check invoice, packing list and B/L, track GD dates and free days, and draft client updates.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Gaasify", "inLanguage": "en-PK"}, {"@type": "ProfessionalService", "name": "Gaasify", "description": "AI agents for Pakistani clearing and forwarding firms: check invoice, packing list and B/L, watch GD dates and free days, and draft client updates.", "areaServed": "Pakistan", "telephone": "+92 315 2552692"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "We already use WeBOC and PSW. Why do we need this?", "acceptedAnswer": {"@type": "Answer", "text": "You file there. Our tool helps with the other work: checking papers, dates, replies and client messages."}}, {"@type": "Question", "name": "Our documents come as scans and WhatsApp photos. Will it read them?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly yes, but unclear photos can cause mistakes. We test on your old files first and mark what a person should check."}}, {"@type": "Question", "name": "Can it write to clients in Urdu?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We use your style, and your staff check each message before it goes."}}, {"@type": "Question", "name": "How accurate is it?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your papers. We test on old shipments in the trial, so you see the results first."}}, {"@type": "Question", "name": "Who can see our clients’ data?", "acceptedAnswer": {"@type": "Answer", "text": "Before you share a real file, we write down who can see it and when it is deleted. You can first remove names and amounts."}}, {"@type": "Question", "name": "Will it replace our documentation staff?", "acceptedAnswer": {"@type": "Answer", "text": "No. It helps with matching, reminders and writing. Your people still decide, file and handle customs and clients."}}, {"@type": "Question", "name": "We are a small firm. Is it worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if one task repeats every day. If not, we will tell you."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the work and number of shipments. You get the trial price in writing first."}}, {"@type": "Question", "name": "How long does a trial take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the work. We write the time down before we start."}}, {"@type": "Question", "name": "What if we want to stop?", "acceptedAnswer": {"@type": "Answer", "text": "Our written agreement tells you how to stop, what you keep and how your data is deleted."}}]}]}</script>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/js/vendor/gsap-3.12.5.min.js" as="script">
+<link rel="preload" href="assets/js/vendor/ScrollTrigger-3.12.5.min.js" as="script">
+<link rel="preload" href="assets/js/config.js" as="script">
+<link rel="preload" href="assets/js/vendor/lenis-1.3.30.min.js" as="script">
+<link rel="preload" href="assets/js/smooth.js" as="script">
+<link rel="preload" href="assets/js/gaasify.js" as="script">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>/* fonts: the same Archivo and Public Sans as before, now served from this site */
+@font-face{font-family:Archivo;font-style:normal;font-weight:500 800;font-stretch:100% 125%;font-display:swap;src:url(assets/fonts/archivo-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Archivo;font-style:normal;font-weight:500 800;font-stretch:100% 125%;font-display:swap;src:url(assets/fonts/archivo-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/public-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/public-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/public-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/public-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/public-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/public-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <style>
 :root{--bg:#fff;--alt:#eef2f8;--ink:#0b1f3a;--soft:#4d5d76;--line:#d5ddea;--navy:#0b1f3a;--orange:#ff6a13;--ok:#12804a;--bad:#c62a2f;color-scheme:light}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}body{background:var(--bg);color:var(--ink);font:400 17px/1.6 'Public Sans',system-ui,sans-serif}
@@ -248,104 +263,6 @@ h2+p{margin-top:12px}
 </style>
 <a class="btn float wa" id="float" href="https://wa.me/923152552692" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg class="wi" aria-hidden="true"><use href="#wa"/></svg><span class="lbl">Chat with us</span></a>
 
-<script>
-const CONTACT={whatsapp:"923152552692",email:""}; // add real details before launch
-const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const D=[
-[['Sample Traders','Sample Traders','Sample Traders (Pvt) Ltd'],['Ceramic tiles','Ceramic tiles','Ceramic tiles'],['1,200','1,200','1,200'],['24,500 kg','24,500 kg','25,400 kg'],['','SAMU 1234567','SAMU 1234567']],
-[['Demo Mills Ltd','Demo Mills Ltd','Demo Mills Ltd'],['Loom parts','Loom parts','Loom parts'],['48','46','48'],['8,120 kg','8,120 kg','8,120 kg'],['','SAMU 7654321','SAMU 7654321']],
-[['Example Plastics','Example Plastics','Example Plastics'],['PP granules','PP granules','PP granules'],['800','800','800'],['20,000 kg','20,000 kg','20,000 kg'],['','SAMU 2468135','SAMU 2468135']]];
-const PN=['Invoice','Packing list','B/L'],L2=['Receiver (consignee)','Goods','Packages','Gross weight','Container no.'];
-const TIP=['Make the name exactly the same on all papers.','Make the goods description match.','Count again and correct the packing list or B/L.','Ask for the correct weight and a corrected paper.','Confirm the container number with the shipping line.'];
-const el=(c,t,tag)=>{const e=document.createElement(tag||'span');e.className=c;if(t!==undefined)e.textContent=t;return e};
-const DOC='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/></svg>';
-let timers=[],cur=0;
-function build(){const d=D[cur],sh=$('sheets'),fl=$('flds');sh.querySelectorAll('.sheet').forEach(x=>x.remove());fl.innerHTML='';
-const bad=d.map(x=>new Set(x.filter(Boolean)).size>1),cells=d.map(()=>[]);
-for(let c=0;c<3;c++){const sheet=el('sheet','',  'div');const h=el('sh','','div');h.innerHTML=DOC;h.append(el('',['Invoice','Packing list','Bill of lading (B/L)'][c]));sheet.append(h);
-d.forEach((x,i)=>{const f=el('f'+(x[c]?'':' na'),'','div');f.append(el('',L2[i],'small'),el('',x[c]||'Not on this paper','b'));f.title=x[c]||'';cells[i][c]=[f];sheet.append(f)});sh.append(sheet)}
-const rows=d.map((x,i)=>{const r=el('fr','','div');r.append(el('',L2[i],'b'));const cs=el('cs','','div');
-x.forEach((v,c)=>{const e=el('c'+(v?'':' na'),'','div');e.append(el('',PN[c],'small'),document.createTextNode(v||'—'));cells[i][c].push(e);cs.append(e)});r.append(cs);fl.append(r);return r});
-return{d,bad,cells,rows}}
-function check(){timers.forEach(clearTimeout);timers=[];const{d,bad,cells,rows}=build(),v=$('verdict'),bm=$('beam');v.className='';v.innerHTML='';
-const later=(f,t)=>still?f():timers.push(setTimeout(f,t));
-d.forEach((x,i)=>{const common=x.filter(Boolean).sort((p,q)=>x.filter(y=>y===q).length-x.filter(y=>y===p).length)[0];
-cells[i].forEach(([a,b],c)=>{a.classList.add('wait');b.classList.add('wait')});
-later(()=>{cells[i].forEach((pair,c)=>{const odd=bad[i]&&x[c]&&x[c]!==common;pair.forEach(e=>{e.classList.remove('wait');e.classList.add(bad[i]?'diff':'ok');if(odd)e.classList.add('odd')})});rows[i].classList.add(bad[i]?'bad':'ok')},(i+.5)*430+150)});
-bm.classList.remove('go');void bm.offsetWidth;if(!still)bm.classList.add('go');
-later(()=>{const m=bad.map((z,i)=>z?i:-1).filter(i=>i>=0);v.className=m.length?'found':'clean';
-const count=el('count',m.length||'✓'),box=el('say','','div');
-box.append(el('t',m.length?(m.length>1?m.length+' mistakes found':'1 mistake found'):'No mistakes found',  'div'));
-m.forEach(i=>{const x=d[i],common=x.filter(Boolean).sort((p,q)=>x.filter(y=>y===q).length-x.filter(y=>y===p).length)[0];const odd=x.map((val,c)=>val&&val!==common?PN[c]+' says '+val:null).filter(Boolean);
-box.append(el('vl',L2[i]+': '+odd.join(', ')+'. The other papers say '+common+'.','div'),el('tip',TIP[i],'div'))});
-if(!m.length)box.append(el('tip','All 5 checks match. Your agent still looks once before filing.','div'));
-else box.append(el('tip','Found before the GD is filed, not after.','div'));
-v.append(count,box)},5*430+700)}
-const pill=()=>{const l=document.querySelector('[name=sample]:checked').parentNode,p=$('seg').querySelector('.pill');Object.assign(p.style,{width:l.offsetWidth+'px',height:l.offsetHeight+'px',transform:`translate(${l.offsetLeft}px,${l.offsetTop}px)`})};
-const pick=n=>{cur=n;document.querySelector(`[name=sample][value="${n}"]`).checked=true;pill();check()};
-$('run').onclick=()=>pick((cur+1)%3);$('seg').onchange=()=>pick(+document.querySelector('[name=sample]:checked').value);
-new ResizeObserver(pill).observe($('seg'));check();
-
-const day0=()=>{const t=new Date();t.setHours(0,0,0,0);return t},fmtD=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
-function dl(){const v=$('arr').value,fd=Math.min(60,Math.max(1,Math.round(+$('fd').value)||7));document.querySelectorAll('.fdc button').forEach(b=>b.classList.toggle('on',+b.dataset.d===fd));
-if(!v)return;const arr=new Date(v+'T00:00:00'),T=day0(),lf=plus(arr,fd-1),gd=plus(arr,20),n=x=>Math.round((x-T)/864e5);
-const lv=(k,w)=>k<0?'bad':k<=w?'warn':'ok',tx=k=>k<0?Math.abs(k)+(Math.abs(k)===1?' day':' days')+' ago':k===0?'Today':k+(k===1?' day':' days')+' left';
-const set=(i,d,k,w)=>{$('m'+i).textContent=fmtD(d);const e=$('e'+i);e.textContent=i==1?(k===0?'Today':k<0?Math.abs(k)+(Math.abs(k)===1?' day':' days')+' ago':'In the future'):(k<0?'Passed':tx(k));if(i>1){e.className=lv(k,w);$('mm'+i).dataset.s=lv(k,w)}};
-set(1,arr,n(arr));set(2,lf,n(lf),2);set(3,gd,n(gd),3);
-const span=Math.max(20,fd-1,n(arr)*-1)+3,pc=x=>Math.min(100,Math.max(0,(x-arr)/864e5/span*100));
-$('td2').style.left=pc(lf)+'%';$('td3').style.left=pc(gd)+'%';const tp=pc(T);$('tf').style.width=tp+'%';$('tnow').style.left=tp+'%';$('tnow').style.display=T<arr?'none':'block';
-$('trk').dataset.s=lv(n(lf),2);
-const L=fmtD(lf),A=fmtD(arr);$('cmsg').textContent=n(lf)<0?'Hello, your container arrived on '+A+'. The free days ended on '+L+', so extra charges may apply. We are working to clear it as soon as possible. Please send any missing papers today.':'Hello, your container arrived on '+A+'. The free days end on '+L+'. Please send the invoice and packing list today, so we can file the GD and clear before that date.'}
-$('arr').value=iso(plus(day0(),-3));$('arr').max=iso(plus(day0(),0));
-$('arr').oninput=$('fd').oninput=dl;document.querySelectorAll('.fdc button').forEach(b=>b.onclick=()=>{$('fd').value=b.dataset.d;dl()});
-$('ccopy').onclick=()=>copy($('cmsg').textContent,$('ccopy'));dl();
-let cTop=1e9,flOn=null,flq=0,mq0=0;const fl=()=>{flq=0;const on=scrollY>500&&cTop-scrollY>innerHeight*.6;if(on!==flOn){flOn=on;$('float').classList.toggle('show',on)}};const meas0=()=>{mq0=0;cTop=$('contact').getBoundingClientRect().top+scrollY;fl()};const re0=()=>{if(!mq0)mq0=requestAnimationFrame(meas0)};addEventListener('scroll',()=>{if(!flq)flq=requestAnimationFrame(fl)},{passive:true});addEventListener('resize',re0);addEventListener('load',re0);if('ResizeObserver'in window)new ResizeObserver(re0).observe(document.body);document.fonts&&document.fonts.ready.then(re0);meas0();
-const spy=[...document.querySelectorAll('header nav a')];if('IntersectionObserver'in window){const map=new Map(spy.map(a=>[a.getAttribute('href').slice(1),a]));const io=new IntersectionObserver(es=>es.forEach(e=>{const a=map.get(e.target.id);if(a&&e.isIntersecting){spy.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true')}}),{rootMargin:'-40% 0px -55% 0px'});map.forEach((a,id)=>{const t=document.getElementById(id);t&&io.observe(t)})}
-const nav=document.querySelector('header nav'),mn=$('menu'),shut=()=>{nav.classList.remove('open');mn.setAttribute('aria-expanded',false)};
-mn.onclick=()=>mn.setAttribute('aria-expanded',nav.classList.toggle('open'));nav.onclick=shut;addEventListener('keydown',e=>e.key==='Escape'&&shut());
-{const b=$('bench');let px=0,py=0,pq=0;b.addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(!pq)pq=requestAnimationFrame(()=>{pq=0;const r=b.getBoundingClientRect();b.style.setProperty('--mx',px-r.left+'px');b.style.setProperty('--my',py-r.top+'px')})},{passive:true})}
-const copy=(t,b)=>navigator.clipboard.writeText(t).then(()=>b.textContent='Copied').catch(()=>b.textContent='Select the text to copy');
-const link=(label,href,cls)=>{const a=document.createElement('a');a.className='btn '+(cls||'');if(cls==='wa')a.innerHTML='<svg class="wi" aria-hidden="true"><use href="#wa"/></svg>';a.append(label);a.href=href;a.target='_blank';a.rel='noopener';return a};
-if(CONTACT.whatsapp){$('ways').append(link('Chat with us','https://wa.me/'+CONTACT.whatsapp,'wa'));document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+CONTACT.whatsapp+(a.dataset.text?'?text='+encodeURIComponent(a.dataset.text):'');a.target='_blank';a.rel='noopener'})}
-if(CONTACT.email)$('ways').append(link('Email '+CONTACT.email,'mailto:'+CONTACT.email));
-if(!$('ways').children.length)$('ways').hidden=true;
-$('form').onsubmit=e=>{e.preventDefault();let first=null;
-[['n','Add your name so we know who to reply to.']].forEach(([id,t])=>{const i=$(id),box=i.parentNode,bad=!i.value.trim();box.classList.toggle('err',bad);i.setAttribute('aria-invalid',bad);box.querySelector('em')?.remove();if(bad){const m=document.createElement('em');m.textContent=t;box.append(m);first=first||i}});
-if(first){first.focus();return}
-const msg=`Hello Gaasify,\nName and company: ${$('n').value}\n${$('c').value.trim()?'Contact: '+$('c').value.trim()+'\n':''}Task: ${document.querySelector('[name=t]:checked').value}\nDetails: ${$('m').value}`,r=$('ready'),lead={name:$('n').value,contact:$('c').value,message:$('m').value,topic:document.querySelector('[name=t]:checked').value,website:$('hp').value};
-r.innerHTML='<div class="done"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26"/><path d="M18 31l8 8 17-18"/></svg><h3>Your message is ready</h3><p></p><pre></pre><div class="row"></div></div>';
-r.querySelector('p').textContent=CONTACT.whatsapp||CONTACT.email?'WhatsApp should open with your message. If it did not, press the button.':'It has not been sent: our contact details are still to be added.';r.querySelector('pre').textContent=msg;const row=r.querySelector('.row');
-if(CONTACT.whatsapp)row.append(link('Open WhatsApp','https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(msg),'wa'));
-if(CONTACT.email)row.append(link('Send by email','mailto:'+CONTACT.email+'?body='+encodeURIComponent(msg),'line'));
-const mk=(t,f)=>{const b=document.createElement('button');b.type='button';b.className='btn line';b.textContent=t;b.onclick=()=>f(b);row.append(b)};
-mk('Copy message',b=>copy(msg,b));mk('Edit',()=>{r.hidden=true;$('form').hidden=false});
-$('form').hidden=true;r.hidden=false;if(CONTACT.whatsapp)window.open('https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(msg),'_blank','noopener');const note=r.querySelector('p'),base=note.textContent,fin=ok=>{note.textContent=base+(ok?' Your details are also saved, so we can reply even if you do not send it.':' We could not save your details, so press send in WhatsApp for us to receive it.')};if(window.Gaasify){note.textContent=base+' Saving your details…';Gaasify.lead(lead).then(x=>fin(x.ok))}else fin(false);window.ScrollTrigger&&ScrollTrigger.refresh()};
-</script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script>
-if(matchMedia('(max-width:700px)').matches)document.querySelector('#port svg').setAttribute('viewBox','150 0 950 360');
-// Motion layer: the page works fully without it
-if(window.gsap&&window.ScrollTrigger&&!still){
-gsap.registerPlugin(ScrollTrigger);
-const all=s=>gsap.utils.toArray(s),once=(t,start)=>({trigger:t,start:start||'top 82%',once:true});
-gsap.to('#prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
-const h1=document.querySelector('h1');h1.setAttribute('aria-label',h1.textContent);
-h1.innerHTML=h1.textContent.split(' ').map(w=>'<span class="w" aria-hidden="true">'+w+'</span>').join(' ');
-gsap.timeline({defaults:{ease:'power3.out'}}).from('h1 .w',{y:60,opacity:0,rotate:6,stagger:.08,duration:.8}).from('.hero p, .hero .row:not(.bench .row)',{y:24,opacity:0,stagger:.1},'-=.5').from('#bench',{y:60,opacity:0,duration:1},.3);
-all('h2').forEach(t=>gsap.from(t,{y:30,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:once(t)}));
-gsap.from('.big',{textContent:0,snap:{textContent:1},duration:1.6,ease:'power2.out',scrollTrigger:once('#rules')});
-ScrollTrigger.batch('.chain>div,.rule li,.svc a,.dl,.track,.guides a,.steps li,.not li,.ways article,.safe li,.faq .flist,.fchips,.ask,.after li,#card,.psteps',{start:'top 88%',once:true,onEnter:b=>gsap.from(b,{y:40,opacity:0,duration:.7,ease:'power3.out',stagger:.08,clearProps:'transform,opacity'})});
-const mm=gsap.matchMedia();
-mm.add('(hover: hover) and (pointer: fine)',()=>{const off=[];const on=(el,ev,f)=>{el.addEventListener(ev,f);off.push(()=>el.removeEventListener(ev,f))};
-
-all('.hero .btn.line, .hero a.btn, header .btn').forEach(m=>{on(m,'pointermove',e=>{const r=m.getBoundingClientRect();gsap.to(m,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.35,duration:.3})});on(m,'pointerleave',()=>gsap.to(m,{x:0,y:0,ease:'elastic.out(1,.4)',duration:.7}))});
-return()=>off.forEach(f=>f())});
-document.fonts&&document.fonts.ready.then(()=>ScrollTrigger.refresh());
-document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>ScrollTrigger.refresh()));
-}
-</script>
 <style>
 .seahero{position:relative;background:radial-gradient(90% 70% at 50% 0,#1c3a69,#0b1f3a 70%);color:#fff;overflow:hidden;padding-bottom:96px}.seahero h1{color:#fff}.seahero .hero p,.seahero .points{color:#c6d3ea}.seahero .btn.line{color:#fff;border-color:#ffffff66;background:transparent}.seahero .points li::before{color:#ff6a13}
 .surf{position:absolute;left:0;right:0;height:56px;overflow:hidden;pointer-events:none}.surf svg{position:absolute;bottom:-1px;left:0;width:6000px;height:44px;animation:wave 7s linear infinite}.surf .a{bottom:9px;animation-duration:11s;opacity:.35}.surf.end{bottom:0}.surf.end svg{fill:var(--bg)}.surf.end .a{fill:#6f8fc4}.boat.hb{bottom:30px;z-index:0;opacity:.9;animation-duration:30s}
@@ -435,6 +352,105 @@ section.dark{--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/s
 .agline{display:flex;gap:18px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:26px;padding:18px 22px;border:1px solid #ffffff2e;border-radius:16px}.agline p{margin:0;color:#fff;font-weight:600;max-width:52ch}.agline .btn{color:#fff;border-color:#ffffff66}
 @media(max-width:860px){.dl{grid-template-columns:1fr}.mil{grid-template-columns:1fr}.m{grid-template-columns:auto 1fr auto;align-items:center;gap:6px 12px}.m span{grid-column:2}.m strong{grid-column:2;grid-row:2;font-size:1.15rem}.m em{grid-column:3;grid-row:1/3;text-align:right}.m .td{grid-row:1/3}.dlout{padding:20px}}
 </style>
+
+<script>
+const CONTACT={whatsapp:"923152552692",email:""}; // add real details before launch
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const D=[
+[['Sample Traders','Sample Traders','Sample Traders (Pvt) Ltd'],['Ceramic tiles','Ceramic tiles','Ceramic tiles'],['1,200','1,200','1,200'],['24,500 kg','24,500 kg','25,400 kg'],['','SAMU 1234567','SAMU 1234567']],
+[['Demo Mills Ltd','Demo Mills Ltd','Demo Mills Ltd'],['Loom parts','Loom parts','Loom parts'],['48','46','48'],['8,120 kg','8,120 kg','8,120 kg'],['','SAMU 7654321','SAMU 7654321']],
+[['Example Plastics','Example Plastics','Example Plastics'],['PP granules','PP granules','PP granules'],['800','800','800'],['20,000 kg','20,000 kg','20,000 kg'],['','SAMU 2468135','SAMU 2468135']]];
+const PN=['Invoice','Packing list','B/L'],L2=['Receiver (consignee)','Goods','Packages','Gross weight','Container no.'];
+const TIP=['Make the name exactly the same on all papers.','Make the goods description match.','Count again and correct the packing list or B/L.','Ask for the correct weight and a corrected paper.','Confirm the container number with the shipping line.'];
+const el=(c,t,tag)=>{const e=document.createElement(tag||'span');e.className=c;if(t!==undefined)e.textContent=t;return e};
+const DOC='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/></svg>';
+let timers=[],cur=0;
+function build(){const d=D[cur],sh=$('sheets'),fl=$('flds');sh.querySelectorAll('.sheet').forEach(x=>x.remove());fl.innerHTML='';
+const bad=d.map(x=>new Set(x.filter(Boolean)).size>1),cells=d.map(()=>[]);
+for(let c=0;c<3;c++){const sheet=el('sheet','',  'div');const h=el('sh','','div');h.innerHTML=DOC;h.append(el('',['Invoice','Packing list','Bill of lading (B/L)'][c]));sheet.append(h);
+d.forEach((x,i)=>{const f=el('f'+(x[c]?'':' na'),'','div');f.append(el('',L2[i],'small'),el('',x[c]||'Not on this paper','b'));f.title=x[c]||'';cells[i][c]=[f];sheet.append(f)});sh.append(sheet)}
+const rows=d.map((x,i)=>{const r=el('fr','','div');r.append(el('',L2[i],'b'));const cs=el('cs','','div');
+x.forEach((v,c)=>{const e=el('c'+(v?'':' na'),'','div');e.append(el('',PN[c],'small'),document.createTextNode(v||'—'));cells[i][c].push(e);cs.append(e)});r.append(cs);fl.append(r);return r});
+return{d,bad,cells,rows}}
+function check(){timers.forEach(clearTimeout);timers=[];const{d,bad,cells,rows}=build(),v=$('verdict'),bm=$('beam');v.className='';v.innerHTML='';
+const later=(f,t)=>still?f():timers.push(setTimeout(f,t));
+d.forEach((x,i)=>{const common=x.filter(Boolean).sort((p,q)=>x.filter(y=>y===q).length-x.filter(y=>y===p).length)[0];
+cells[i].forEach(([a,b],c)=>{a.classList.add('wait');b.classList.add('wait')});
+later(()=>{cells[i].forEach((pair,c)=>{const odd=bad[i]&&x[c]&&x[c]!==common;pair.forEach(e=>{e.classList.remove('wait');e.classList.add(bad[i]?'diff':'ok');if(odd)e.classList.add('odd')})});rows[i].classList.add(bad[i]?'bad':'ok')},(i+.5)*430+150)});
+bm.classList.remove('go');void bm.offsetWidth;if(!still)bm.classList.add('go');
+later(()=>{const m=bad.map((z,i)=>z?i:-1).filter(i=>i>=0);v.className=m.length?'found':'clean';
+const count=el('count',m.length||'✓'),box=el('say','','div');
+box.append(el('t',m.length?(m.length>1?m.length+' mistakes found':'1 mistake found'):'No mistakes found',  'div'));
+m.forEach(i=>{const x=d[i],common=x.filter(Boolean).sort((p,q)=>x.filter(y=>y===q).length-x.filter(y=>y===p).length)[0];const odd=x.map((val,c)=>val&&val!==common?PN[c]+' says '+val:null).filter(Boolean);
+box.append(el('vl',L2[i]+': '+odd.join(', ')+'. The other papers say '+common+'.','div'),el('tip',TIP[i],'div'))});
+if(!m.length)box.append(el('tip','All 5 checks match. Your agent still looks once before filing.','div'));
+else box.append(el('tip','Found before the GD is filed, not after.','div'));
+v.append(count,box)},5*430+700)}
+const pill=()=>{const l=document.querySelector('[name=sample]:checked').parentNode,p=$('seg').querySelector('.pill');Object.assign(p.style,{width:l.offsetWidth+'px',height:l.offsetHeight+'px',transform:`translate(${l.offsetLeft}px,${l.offsetTop}px)`})};
+const pick=n=>{cur=n;document.querySelector(`[name=sample][value="${n}"]`).checked=true;pill();check()};
+$('run').onclick=()=>pick((cur+1)%3);$('seg').onchange=()=>pick(+document.querySelector('[name=sample]:checked').value);
+new ResizeObserver(pill).observe($('seg'));check();
+
+const day0=()=>{const t=new Date();t.setHours(0,0,0,0);return t},fmtD=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+function dl(){const v=$('arr').value,fd=Math.min(60,Math.max(1,Math.round(+$('fd').value)||7));document.querySelectorAll('.fdc button').forEach(b=>b.classList.toggle('on',+b.dataset.d===fd));
+if(!v)return;const arr=new Date(v+'T00:00:00'),T=day0(),lf=plus(arr,fd-1),gd=plus(arr,20),n=x=>Math.round((x-T)/864e5);
+const lv=(k,w)=>k<0?'bad':k<=w?'warn':'ok',tx=k=>k<0?Math.abs(k)+(Math.abs(k)===1?' day':' days')+' ago':k===0?'Today':k+(k===1?' day':' days')+' left';
+const set=(i,d,k,w)=>{$('m'+i).textContent=fmtD(d);const e=$('e'+i);e.textContent=i==1?(k===0?'Today':k<0?Math.abs(k)+(Math.abs(k)===1?' day':' days')+' ago':'In the future'):(k<0?'Passed':tx(k));if(i>1){e.className=lv(k,w);$('mm'+i).dataset.s=lv(k,w)}};
+set(1,arr,n(arr));set(2,lf,n(lf),2);set(3,gd,n(gd),3);
+const span=Math.max(20,fd-1,n(arr)*-1)+3,pc=x=>Math.min(100,Math.max(0,(x-arr)/864e5/span*100));
+$('td2').style.left=pc(lf)+'%';$('td3').style.left=pc(gd)+'%';const tp=pc(T);$('tf').style.width=tp+'%';$('tnow').style.left=tp+'%';$('tnow').style.display=T<arr?'none':'block';
+$('trk').dataset.s=lv(n(lf),2);
+const L=fmtD(lf),A=fmtD(arr);$('cmsg').textContent=n(lf)<0?'Hello, your container arrived on '+A+'. The free days ended on '+L+', so extra charges may apply. We are working to clear it as soon as possible. Please send any missing papers today.':'Hello, your container arrived on '+A+'. The free days end on '+L+'. Please send the invoice and packing list today, so we can file the GD and clear before that date.'}
+$('arr').value=iso(plus(day0(),-3));$('arr').max=iso(plus(day0(),0));
+$('arr').oninput=$('fd').oninput=dl;document.querySelectorAll('.fdc button').forEach(b=>b.onclick=()=>{$('fd').value=b.dataset.d;dl()});
+$('ccopy').onclick=()=>copy($('cmsg').textContent,$('ccopy'));dl();
+let cTop=1e9,flOn=null,flq=0,mq0=0;const fl=()=>{flq=0;const on=scrollY>500&&cTop-scrollY>innerHeight*.6;if(on!==flOn){flOn=on;$('float').classList.toggle('show',on)}};const meas0=()=>{mq0=0;cTop=$('contact').getBoundingClientRect().top+scrollY;fl()};const re0=()=>{if(!mq0)mq0=requestAnimationFrame(meas0)};addEventListener('scroll',()=>{if(!flq)flq=requestAnimationFrame(fl)},{passive:true});addEventListener('resize',re0);addEventListener('load',re0);if('ResizeObserver'in window)new ResizeObserver(re0).observe(document.body);document.fonts&&document.fonts.ready.then(re0);meas0();
+const spy=[...document.querySelectorAll('header nav a')];if('IntersectionObserver'in window){const map=new Map(spy.map(a=>[a.getAttribute('href').slice(1),a]));const io=new IntersectionObserver(es=>es.forEach(e=>{const a=map.get(e.target.id);if(a&&e.isIntersecting){spy.forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true')}}),{rootMargin:'-40% 0px -55% 0px'});map.forEach((a,id)=>{const t=document.getElementById(id);t&&io.observe(t)})}
+const nav=document.querySelector('header nav'),mn=$('menu'),shut=()=>{nav.classList.remove('open');mn.setAttribute('aria-expanded',false)};
+mn.onclick=()=>mn.setAttribute('aria-expanded',nav.classList.toggle('open'));nav.onclick=shut;addEventListener('keydown',e=>e.key==='Escape'&&shut());
+{const b=$('bench');let px=0,py=0,pq=0;b.addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;if(!pq)pq=requestAnimationFrame(()=>{pq=0;const r=b.getBoundingClientRect();b.style.setProperty('--mx',px-r.left+'px');b.style.setProperty('--my',py-r.top+'px')})},{passive:true})}
+const copy=(t,b)=>navigator.clipboard.writeText(t).then(()=>b.textContent='Copied').catch(()=>b.textContent='Select the text to copy');
+const link=(label,href,cls)=>{const a=document.createElement('a');a.className='btn '+(cls||'');if(cls==='wa')a.innerHTML='<svg class="wi" aria-hidden="true"><use href="#wa"/></svg>';a.append(label);a.href=href;a.target='_blank';a.rel='noopener';return a};
+if(CONTACT.whatsapp){$('ways').append(link('Chat with us','https://wa.me/'+CONTACT.whatsapp,'wa'));document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+CONTACT.whatsapp+(a.dataset.text?'?text='+encodeURIComponent(a.dataset.text):'');a.target='_blank';a.rel='noopener'})}
+if(CONTACT.email)$('ways').append(link('Email '+CONTACT.email,'mailto:'+CONTACT.email));
+if(!$('ways').children.length)$('ways').hidden=true;
+$('form').onsubmit=e=>{e.preventDefault();let first=null;
+[['n','Add your name so we know who to reply to.']].forEach(([id,t])=>{const i=$(id),box=i.parentNode,bad=!i.value.trim();box.classList.toggle('err',bad);i.setAttribute('aria-invalid',bad);box.querySelector('em')?.remove();if(bad){const m=document.createElement('em');m.textContent=t;box.append(m);first=first||i}});
+if(first){first.focus();return}
+const msg=`Hello Gaasify,\nName and company: ${$('n').value}\n${$('c').value.trim()?'Contact: '+$('c').value.trim()+'\n':''}Task: ${document.querySelector('[name=t]:checked').value}\nDetails: ${$('m').value}`,r=$('ready'),lead={name:$('n').value,contact:$('c').value,message:$('m').value,topic:document.querySelector('[name=t]:checked').value,website:$('hp').value};
+r.innerHTML='<div class="done"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26"/><path d="M18 31l8 8 17-18"/></svg><h3>Your message is ready</h3><p></p><pre></pre><div class="row"></div></div>';
+r.querySelector('p').textContent=CONTACT.whatsapp||CONTACT.email?'WhatsApp should open with your message. If it did not, press the button.':'It has not been sent: our contact details are still to be added.';r.querySelector('pre').textContent=msg;const row=r.querySelector('.row');
+if(CONTACT.whatsapp)row.append(link('Open WhatsApp','https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(msg),'wa'));
+if(CONTACT.email)row.append(link('Send by email','mailto:'+CONTACT.email+'?body='+encodeURIComponent(msg),'line'));
+const mk=(t,f)=>{const b=document.createElement('button');b.type='button';b.className='btn line';b.textContent=t;b.onclick=()=>f(b);row.append(b)};
+mk('Copy message',b=>copy(msg,b));mk('Edit',()=>{r.hidden=true;$('form').hidden=false});
+$('form').hidden=true;r.hidden=false;if(CONTACT.whatsapp)window.open('https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(msg),'_blank','noopener');const note=r.querySelector('p'),base=note.textContent,fin=ok=>{note.textContent=base+(ok?' Your details are also saved, so we can reply even if you do not send it.':' We could not save your details, so press send in WhatsApp for us to receive it.')};if(window.Gaasify){note.textContent=base+' Saving your details…';Gaasify.lead(lead).then(x=>fin(x.ok))}else fin(false);window.ScrollTrigger&&ScrollTrigger.refresh()};
+</script>
+<script src="assets/js/vendor/gsap-3.12.5.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger-3.12.5.min.js"></script>
+<script>
+if(matchMedia('(max-width:700px)').matches)document.querySelector('#port svg').setAttribute('viewBox','150 0 950 360');
+// Motion layer: the page works fully without it
+if(window.gsap&&window.ScrollTrigger&&!still){
+gsap.registerPlugin(ScrollTrigger);
+const all=s=>gsap.utils.toArray(s),once=(t,start)=>({trigger:t,start:start||'top 82%',once:true});
+gsap.to('#prog',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+const h1=document.querySelector('h1');h1.setAttribute('aria-label',h1.textContent);
+h1.innerHTML=h1.textContent.split(' ').map(w=>'<span class="w" aria-hidden="true">'+w+'</span>').join(' ');
+gsap.timeline({defaults:{ease:'power3.out'}}).from('h1 .w',{y:60,opacity:0,rotate:6,stagger:.08,duration:.8}).from('.hero p, .hero .row:not(.bench .row)',{y:24,opacity:0,stagger:.1},'-=.5').from('#bench',{y:60,opacity:0,duration:1},.3);
+all('h2').forEach(t=>gsap.from(t,{y:30,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:once(t)}));
+gsap.from('.big',{textContent:0,snap:{textContent:1},duration:1.6,ease:'power2.out',scrollTrigger:once('#rules')});
+ScrollTrigger.batch('.chain>div,.rule li,.svc a,.dl,.track,.guides a,.steps li,.not li,.ways article,.safe li,.faq .flist,.fchips,.ask,.after li,#card,.psteps',{start:'top 88%',once:true,onEnter:b=>gsap.from(b,{y:40,opacity:0,duration:.7,ease:'power3.out',stagger:.08,clearProps:'transform,opacity'})});
+const mm=gsap.matchMedia();
+mm.add('(hover: hover) and (pointer: fine)',()=>{const off=[];const on=(el,ev,f)=>{el.addEventListener(ev,f);off.push(()=>el.removeEventListener(ev,f))};
+
+all('.hero .btn.line, .hero a.btn, header .btn').forEach(m=>{on(m,'pointermove',e=>{const r=m.getBoundingClientRect();gsap.to(m,{x:(e.clientX-r.left-r.width/2)*.25,y:(e.clientY-r.top-r.height/2)*.35,duration:.3})});on(m,'pointerleave',()=>gsap.to(m,{x:0,y:0,ease:'elastic.out(1,.4)',duration:.7}))});
+return()=>off.forEach(f=>f())});
+document.fonts&&document.fonts.ready.then(()=>ScrollTrigger.refresh());
+document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>ScrollTrigger.refresh()));
+}
+</script>
 <script>
 document.querySelectorAll('.fchips button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fchips button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.faq details').forEach(d=>{d.hidden=b.dataset.f!=='all'&&d.dataset.c!==b.dataset.f;d.style.opacity='';d.style.transform=''});window.ScrollTrigger&&ScrollTrigger.refresh()});
 if('IntersectionObserver'in window){const seen=new Set(),fl=document.getElementById('float');const o=new IntersectionObserver(es=>{es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));fl.classList.toggle('away',seen.size>0)});o.observe(document.getElementById('contact'));o.observe(document.getElementById('bench'));o.observe(document.getElementById('agents'));new IntersectionObserver((e,s)=>{if(e[0].isIntersecting){s.disconnect();check()}},{threshold:.35}).observe(document.getElementById('bench'));o.observe(document.getElementById('foot'));
@@ -459,7 +475,7 @@ if('ResizeObserver'in window)new ResizeObserver(re).observe(document.body);docum
 </script>
 <style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:clip}.lenis.lenis-smooth iframe{pointer-events:none}.logo{white-space:nowrap;flex:none}header .btn{white-space:nowrap;flex:none}[tabindex="-1"]:focus{outline:0}.idle,.idle *,.idle::before,.idle::after,.idle *::before,.idle *::after{animation-play-state:paused!important}@media(max-width:340px){header .wrap{gap:8px}.logo{font-size:1.2rem}header .btn{padding:5px 9px;font-size:.86rem}#menu{width:38px;height:38px;padding:10px 9px}.seg b{white-space:normal}.seg label>span{padding:8px 2px}.fr .cs{grid-template-columns:1fr}}</style>
 <script src="assets/js/config.js"></script>
-<script src="assets/js/lenis.min.js"></script><script src="assets/js/smooth.js"></script>
+<script src="assets/js/vendor/lenis-1.3.30.min.js"></script><script src="assets/js/smooth.js"></script>
 <script src="assets/js/gaasify.js"></script>
 </body>
 </html>
