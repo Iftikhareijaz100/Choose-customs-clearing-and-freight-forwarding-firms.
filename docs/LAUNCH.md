@@ -9,8 +9,8 @@
   (run `scripts/build.py` again with your own domain when you have one)
 
 ## Do next
-1. **Public access.** The site must not be behind Vercel sign-in, or clients and Google cannot open it
-   (Project, Settings, Deployment Protection).
+1. **Public access.** Checked on 9 December 2026: https://gaasify.vercel.app opens for anyone. Vercel sign-in only covers
+   preview copies, not this main address. If you ever see a login page there, check Project, Settings, Deployment Protection.
 2. **Domain.** Buy it, add it in Vercel (Project, Settings, Domains), then run
    `python3 scripts/build.py https://yourdomain.com`, commit and push.
    This adds canonical links, the share image address, `sitemap.xml` and `robots.txt`.
